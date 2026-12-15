@@ -95,12 +95,12 @@ In this world, Chorus connects collections to sources, and OpenSubsonic connects
 
 Basically, OpenSubsonic is solving a different part of the stack, and it absolutely complements Chorus. The two protocols can work together to form a greater whole.
 
-#### What about Shoutcast/Icecast/AzuraCast/etc.?
+#### <span id="linear">What about Shoutcast/Icecast/AzuraCast/etc.</span>?
 
 There is a common confusion when it comes to what is meant by "streaming." The two most common uses are:
 
 1. Having a synchronous, possibly-curated live stream that comes from a single source and is broadcast to multiple listeners simultaneously (a "radio station", also more generally known as a "linear stream")
-2. Having the ability for users to peruse a collection and stream the music on-demand rather than having to download and acquire it up-front (a "streaming platform")
+2. Having the ability for users to peruse a collection and stream the music on-demand rather than having to download and acquire it up-front (a "streaming platform" or a "catalog")
 
 Shoutcast and Icecast refer to the first usage, while Chorus is primarily meant to enable the second usage.
 
