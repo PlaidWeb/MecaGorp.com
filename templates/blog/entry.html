@@ -1,8 +1,8 @@
 {% extends '/entry.html' %}
 
-{% block entry_browser %}
+{% block sidebar_content %}
     <section>
-    <h2>Recent Posts</h2>
+    <h2>Recent Blog Posts</h2>
     <ul>
         {% for entry in get_view(category=category,entry_type_not=('sidebar','link','spec'),count=10) %}
             <li><a href="{{ entry.link }}">{{ entry.title }}</a> ({{ entry.date.humanize() }})</li>
