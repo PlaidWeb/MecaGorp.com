@@ -24,9 +24,9 @@
 
 {% block content %}
     <article class="h-article">
-    <h2>{{ entry.title }}</h2>
+    <h2 class="p-name">{{ entry.title }}</h2>
     <section class="posted">
-        <data class="p-uid" data="{{entry.uuid}}"></data>
+        <data class="u-uid" value="{{entry.uuid}}"></data>
         Posted <time class="dt-published" datetime="{{entry.date.isoformat()}}">
             <span class="date">{{entry.date.format('MMMM D, YYYY')}}</span> at
             <span class="time">{{entry.date.format('hh:mm A Z')}}</span>
