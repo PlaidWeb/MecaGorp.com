@@ -5,8 +5,6 @@ UUID: 445dc055-eb6f-4033-be44-7284341f8e51
 Entry-ID: 17
 status: DRAFT
 
-And people worth watching.
-
 .....
 
 ### Music Sites

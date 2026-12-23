@@ -46,6 +46,8 @@ Like with any client that polls for updates, the receiver should support the sta
 
 The short version: Any time you poll the feed, keep track of the values of the `ETag` and `Last-Modified` response headers, and if you have them, add them to the request's `If-None-Match` and `If-Modified-Since` headers, respectively, and if you get a status code of 304, the feed hasn't updated since the last poll.
 
+Additionally, since music content doesn't tend to change very often, any automated update interval should be fairly slow, such as on the order of hours or even days.
+
 #### Reference implementations
 
 Here is Python stub code for how to implement all of the above, using [requests](https://requests.readthedocs.io/):

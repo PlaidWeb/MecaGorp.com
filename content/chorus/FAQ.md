@@ -51,7 +51,7 @@ ActivityPub itself also doesn't solve the issues of interoperability between dif
 
 #### Why not [microformats](https://microformats.org/)?
 
-While microformats are a very nice means of embedding metadata into HTML documents without requiring so-called "sidecar" formats, the unfortunate reality is that many content platforms these days are not serving up static HTML; instead they are built as app-style frontends which require Javascript to fetch the actual page content using frameworks like ReactJS and Vue, and while it would be really nice if we were still in a server-side-rendering-first web, that is no longer the case.
+While microformats are a very nice means of embedding metadata into HTML documents without requiring so-called "sidecar" formats, the unfortunate reality is that many content platforms these days are not serving up static HTML; instead they are built as app-style frontends which require JavaScript to fetch the actual page content using frameworks like ReactJS and Vue, and while it would be really nice if we were still in a server-side-rendering-first web, that is no longer the case.
 
 Additionally, parsing and presenting microformats can be a lot more complicated than expected even in a pure-static HTML-based ecosystem, and it doesn't provide any greater efficiency than linking to a sidecar file or endpoint.
 
@@ -59,7 +59,7 @@ As such, while microformats are a very nice approach in theory, the practical co
 
 Additionally, it presents multiple performance issues; since all of the data is embedded into the page which the data is about, you have to either embed a complte catalog into the root page of a website (which vastly increases the page retrieval overhead for everyone, including mobile web users), or clients need to do a full tree walk in order to find updates to items, and there is no clear mechanism for signifying whether a dependency has to be retrieved. This could be worked around by adding an optional content hash to every linked item, but that increases the complexity for both publishers and consumers.
 
-Microformats also tend to make use of the page URL as the identifier, which adds difficulty to the process of reconciling URL changes. Microformats do support a `p-uid` property which can be used to reconcile this, but it isn't widely supported.
+Microformats also tend to make use of the page URL as the identifier, which adds difficulty to the process of reconciling URL changes. Microformats do support a `u-uid` property which can be used to reconcile this, but it isn't widely supported.
 
 Also, since every entity is mapped to a URL, there is no standard way to present content that does not map to a specific webpage.
 
